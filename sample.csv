@@ -1,0 +1,51 @@
+brand_label,scale_label,sector_label,cat_label,city_label,state_name,region_label,hours_label,wikidata_id,source_url
+Domino's,National Chains,QSR and Fast Food,Fast food restaurants,Hot Springs,Arkansas,South,Extended Hours,Q839466,https://pizza.dominos.com/arkansas/hot-springs/214-east-grand-ave-ste-a
+McAlister's Deli,Regional Chains,Restaurants and Cafes,Restaurants,Hot Springs,Arkansas,South,Standard Hours,Q17020829,https://locations.mcalistersdeli.com/ar/hot-springs/3954-central-ave
+Popeyes,National Chains,QSR and Fast Food,Fast food restaurants,Hot Springs,Arkansas,South,Extended Hours,Q1330910,https://www.popeyes.com/store-locator/store/restaurant_82189
+Sonic,National Chains,QSR and Fast Food,Fast food restaurants,Hot Springs,Arkansas,South,Extended Hours,Q7561808,https://www.sonicdrivein.com/locations/us/ar/hot-springs/1515-malvern-avenue/store-4381/
+Sonic,National Chains,QSR and Fast Food,Fast food restaurants,Hot Springs,Arkansas,South,Extended Hours,Q7561808,https://www.sonicdrivein.com/locations/us/ar/hot-springs/3701-malvern-avenue/store-6591/
+Sonic,National Chains,QSR and Fast Food,Fast food restaurants,Fountain Lake,Arkansas,South,Extended Hours,Q7561808,https://www.sonicdrivein.com/locations/us/ar/fountain-lake/4311-park-avenue/store-5578/
+Subway,National Chains,QSR and Fast Food,Fast food restaurants,Hot Springs,Arkansas,South,,Q244457,https://github.com/alltheplaces/alltheplaces/blob/master/locations/spiders/subway_us.py
+Taco Bell,National Chains,QSR and Fast Food,Fast food restaurants,Hot Springs,Arkansas,South,Extended Hours,Q752941,https://locations.tacobell.com/ar/hot-springs/141-e-grand-avenue.html
+Taco Bell,National Chains,QSR and Fast Food,Fast food restaurants,Hot Springs,Arkansas,South,Extended Hours,Q752941,https://locations.tacobell.com/ar/hot-springs/2955-malvern-avenue.html
+Waffle House,National Chains,Restaurants and Cafes,Restaurants,Hot Springs,Arkansas,South,Open 24 Hours,Q1701206,https://locations.wafflehouse.com/hotsprings-ar-167/
+Domino's,National Chains,QSR and Fast Food,Fast food restaurants,Hot Springs Village,Arkansas,South,Extended Hours,Q839466,https://pizza.dominos.com/arkansas/hot-springs-village/1195-desoto-blvd
+Domino's,National Chains,QSR and Fast Food,Fast food restaurants,Hot Springs Village,Arkansas,South,Extended Hours,Q839466,https://pizza.dominos.com/arkansas/hot-springs-village/4656-n-highway-7
+Sonic,National Chains,QSR and Fast Food,Fast food restaurants,Hot Springs Village,Arkansas,South,Extended Hours,Q7561808,https://www.sonicdrivein.com/locations/us/ar/hot-springs-village/4700-north-highway-7/store-4111/
+Subway,National Chains,QSR and Fast Food,Fast food restaurants,Hot Springs Village,Arkansas,South,,Q244457,https://github.com/alltheplaces/alltheplaces/blob/master/locations/spiders/subway_us.py
+A&W,Regional Chains,QSR and Fast Food,Fast food restaurants,Hot Springs,Arkansas,South,Standard Hours,Q277641,https://awrestaurants.com/locations/arkansas/hot-springs/3801-central-avenue/
+Applebee's Neighborhood Grill &,National Chains,Restaurants and Cafes,Restaurants,Hot Springs,Arkansas,South,Extended Hours,Q621532,https://restaurants.applebees.com/en-us/ar/hotsprings/4426-central-avenue-89037
+Arby's,National Chains,QSR and Fast Food,Fast food restaurants,Hot Springs,Arkansas,South,Extended Hours,Q630866,https://www.arbys.com/locations/us/ar/hot-springs/200-airport-blvd./store-8361/
+Arby's,National Chains,QSR and Fast Food,Fast food restaurants,Hot Springs,Arkansas,South,Extended Hours,Q630866,https://www.arbys.com/locations/us/ar/hot-springs/3020-central-ave/store-5576/
+Baskin Robbins,National Chains,Restaurants and Cafes,Ice cream shops,Hot Springs,Arkansas,South,Standard Hours,Q584601,https://locations.baskinrobbins.com/ar/hot-springs/3340-central-ave-352020-br
+Chick fil A,National Chains,QSR and Fast Food,Fast food restaurants,Hot Springs,Arkansas,South,Extended Hours,Q491516,https://www.chick-fil-a.com/locations/ar/hot-springs
+Chili's,National Chains,Restaurants and Cafes,Restaurants,Hot Springs,Arkansas,South,Extended Hours,Q1072948,https://www.chilis.com/locations/us/arkansas/hot-springs/hot-springs
+Chipotle,National Chains,QSR and Fast Food,Fast food restaurants,Hot Springs,Arkansas,South,Extended Hours,Q465751,https://locations.chipotle.com/ar/hot-springs/4104-central-ave
+Crumbl Cookies,National Chains,Restaurants and Cafes,Pastry stores,Hot Springs,Arkansas,South,Extended Hours,Q106924414,https://crumblcookies.com/arhotsprings
+DQ Grill & Chill,National Chains,QSR and Fast Food,Fast food restaurants,Hot Springs,Arkansas,South,,Q1141226,https://www.dairyqueen.com/en-us/locations/ar/hot-springs/708-w-grand/333
+Domino's,National Chains,QSR and Fast Food,Fast food restaurants,Hot Springs,Arkansas,South,Extended Hours,Q839466,https://pizza.dominos.com/arkansas/hot-springs/2110-higdon-ferry-rd
+Domino's,National Chains,QSR and Fast Food,Fast food restaurants,Hot Springs,Arkansas,South,Extended Hours,Q839466,https://pizza.dominos.com/arkansas/hot-springs/2744-albert-pike-rd
+Dunkin',National Chains,QSR and Fast Food,Fast food restaurants,Hot Springs,Arkansas,South,Standard Hours,Q847743,https://www.dunkindonuts.com/locations/us/ar/hot-springs/3340-central-ave/store-352020/
+Firehouse Subs,National Chains,QSR and Fast Food,Fast food restaurants,Hot Springs,Arkansas,South,Extended Hours,Q5451873,https://www.firehousesubs.com/store-locator/store/OdgwO812HePRIJXmPE5RFQ
+Freddy's,Regional Chains,QSR and Fast Food,Fast food restaurants,Hot Springs,Arkansas,South,Standard Hours,Q5496837,https://www.freddys.com/location/hot-springs-ar
+Honey Baked Ham,Regional Chains,QSR and Fast Food,Fast food restaurants,Hot Springs,Arkansas,South,Standard Hours,Q5893363,https://www.honeybaked.com/stores/1732
+IHOP,National Chains,Restaurants and Cafes,Restaurants,Hot Springs,Arkansas,South,Open 24 Hours,Q1185675,https://restaurants.ihop.com/ar/hotsprings/breakfast-3837-central-ave-1914
+Jimmy John's,National Chains,QSR and Fast Food,Fast food restaurants,Hot Springs,Arkansas,South,Standard Hours,Q1689380,https://locations.jimmyjohns.com/ar/hot-springs/sandwiches-2741.html
+KFC,National Chains,QSR and Fast Food,Fast food restaurants,Hot Springs,Arkansas,South,,Q524757,https://kbpbrands.com/api/locations
+KFC,National Chains,QSR and Fast Food,Fast food restaurants,Hot Springs,Arkansas,South,Extended Hours,Q524757,https://locations.kfc.com/ar/hot-springs/4010-central-avenue
+Krispy Krunchy Chicken,National Chains,QSR and Fast Food,Fast food restaurants,Hot Springs,Arkansas,South,Standard Hours,Q65087447,https://locations.krispykrunchy.com/ar/hot-springs/2702-mountain-pine-road
+LongHorn Steakhouse,Regional Chains,Restaurants and Cafes,Restaurants,Hot Springs,Arkansas,South,,Q3259007,https://www.longhornsteakhouse.com/api/restaurants
+Nothing Bundt Cakes,Regional Chains,Restaurants and Cafes,Pastry stores,Hot Springs,Arkansas,South,Standard Hours,Q62082526,https://www.nothingbundtcakes.com/find-a-bakery/ar/hotsprings/bakery-964.html
+Panda Express,National Chains,QSR and Fast Food,Fast food restaurants,Hot Springs National Park,Arkansas,South,,Q1358690,https://www.pandaexpress.com/locations/ar/hot-springs-national-park/2291
+Papa John's,National Chains,QSR and Fast Food,Fast food restaurants,Hot Springs,Arkansas,South,Extended Hours,Q2759586,https://locations.papajohns.com/united-states/ar/71913/hot-springs/108-crawford-st
+Pizza Hut,National Chains,Restaurants and Cafes,Restaurants,Hot Springs,Arkansas,South,Extended Hours,Q191615,https://locations.pizzahut.com/ar/hot-springs/1607-albert-pike-rd
+Pizza Hut,National Chains,Restaurants and Cafes,Restaurants,Hot Springs,Arkansas,South,Extended Hours,Q191615,https://locations.pizzahut.com/ar/hot-springs/3539-central-ave
+Popeyes,National Chains,QSR and Fast Food,Fast food restaurants,Hot Springs,Arkansas,South,Extended Hours,Q1330910,https://www.popeyes.com/store-locator/store/restaurant_84849
+Popeyes,National Chains,QSR and Fast Food,Fast food restaurants,Hot Springs,Arkansas,South,Extended Hours,Q1330910,https://www.popeyes.com/store-locator/store/restaurant_82841
+Red Lobster,Regional Chains,Restaurants and Cafes,Restaurants,Hot Springs,Arkansas,South,Extended Hours,Q846301,https://www.redlobster.com/locations/list/ar/hot-springs/4500-central-avenue/
+Sonic,National Chains,QSR and Fast Food,Fast food restaurants,Hot Springs,Arkansas,South,Extended Hours,Q7561808,https://www.sonicdrivein.com/locations/us/ar/hot-springs/1510-albert-pike/store-1120/
+Sonic,National Chains,QSR and Fast Food,Fast food restaurants,Hot Springs,Arkansas,South,Extended Hours,Q7561808,https://www.sonicdrivein.com/locations/us/ar/hot-springs/1528-airport-road/store-3693/
+Sonic,National Chains,QSR and Fast Food,Fast food restaurants,Hot Springs,Arkansas,South,Extended Hours,Q7561808,https://www.sonicdrivein.com/locations/us/ar/hot-springs/3000-central-avenue/store-1100/
+Sonic,National Chains,QSR and Fast Food,Fast food restaurants,Hot Springs,Arkansas,South,Extended Hours,Q7561808,https://www.sonicdrivein.com/locations/us/ar/hot-springs/4520-central-avenue/store-3291/
+Starbucks,National Chains,Restaurants and Cafes,Cafes,Hot Springs,Arkansas,South,Standard Hours,Q37158,https://www.starbucks.com/apiproxy/v1/locations?lat=[redacted]&lng=-[redacted]
+Taco Bell,National Chains,QSR and Fast Food,Fast food restaurants,Hot Springs,Arkansas,South,Extended Hours,Q752941,https://locations.tacobell.com/ar/hot-springs/1100-albert-pike.html
